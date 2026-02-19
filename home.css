@@ -1,0 +1,23 @@
+body {
+background-color: black;
+margin: 0;
+padding: 0;
+font-style: italic;
+}
+
+.logo{
+    border: 1px solid, #ddd;
+    padding: 5px;
+    width: 150px;
+}
+
+.logo img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 20%;
+}
+
+.navigation{
+    display: flex;
+    /* align-content: space-between; */
+}
